@@ -39,7 +39,7 @@ class MerchCreate(BaseModel):
     stock: Annotated[int, Field(strict=True, ge=0)] = Field(description="Unidades disponibles en almacén (nunca negativo, RN-C6-02).")
     description: Optional[StrictStr] = Field(default=None, description="Descripción del producto.")
     image: Optional[StrictStr] = Field(default=None, description="URL de la imagen que se muestra en la web.")
-    __properties: ClassVar[List[str]] = ["name", "category", "price", "stock", "description", "image"]
+    _properties: ClassVar[List[str]] = ["name", "category", "price", "stock", "description", "image"]
 
     model_config = {
         "populate_by_name": True,
