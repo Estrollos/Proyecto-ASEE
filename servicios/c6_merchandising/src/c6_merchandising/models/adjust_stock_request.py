@@ -33,7 +33,7 @@ class AdjustStockRequest(BaseModel):
     """ # noqa: E501
     delta: StrictInt = Field(description="Unidades a sumar (positivo) o restar (negativo).")
     reason: Optional[StrictStr] = None
-    __properties: ClassVar[List[str]] = ["delta", "reason"]
+    _properties: ClassVar[List[str]] = ["delta", "reason"]
 
     model_config = {
         "populate_by_name": True,
